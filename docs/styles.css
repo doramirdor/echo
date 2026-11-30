@@ -73,8 +73,7 @@ a { color: inherit; text-decoration: none; }
 
 /* ===== Brand ===== */
 .brand { display: inline-flex; align-items: center; gap: 11px; font-weight: 700; font-size: 1.14rem; letter-spacing: -0.01em; color: var(--text); }
-.brand__mark { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; color: #fff; background: linear-gradient(150deg, var(--accent-2), var(--accent)); box-shadow: 0 6px 16px rgba(108, 92, 231, 0.34); }
-.brand__mark svg { width: 21px; height: 21px; }
+.brand__mark { display: block; flex: none; }
 
 /* ===== Buttons ===== */
 .btn { display: inline-flex; align-items: center; gap: 9px; font-weight: 600; font-size: 0.96rem; border-radius: 999px; padding: 11px 20px; border: 1px solid transparent; cursor: pointer; white-space: nowrap; transition: transform 0.18s var(--ease), background 0.2s, border-color 0.2s, box-shadow 0.2s; }
@@ -92,8 +91,6 @@ a { color: inherit; text-decoration: none; }
 .nav { position: sticky; top: 0; z-index: 50; backdrop-filter: saturate(180%) blur(14px); -webkit-backdrop-filter: saturate(180%) blur(14px); background: rgba(255, 255, 255, 0.72); border-bottom: 1px solid transparent; transition: border-color 0.25s, background 0.25s, box-shadow 0.25s; }
 .nav.is-scrolled { border-bottom-color: var(--border); background: rgba(255, 255, 255, 0.86); box-shadow: var(--shadow-sm); }
 .nav__inner { display: flex; align-items: center; justify-content: space-between; height: 66px; gap: 20px; }
-.nav .brand__mark { width: 30px; height: 30px; border-radius: 9px; }
-.nav .brand__mark svg { width: 19px; height: 19px; }
 .nav__links { display: flex; gap: 28px; margin-left: auto; }
 .nav__links a { color: var(--text-2); font-size: 0.95rem; font-weight: 500; transition: color 0.18s; }
 .nav__links a:hover { color: var(--text); }

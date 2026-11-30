@@ -1,10 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
-  <rect width="32" height="32" rx="8" fill="#6c5ce7"/>
-  <g fill="#ffffff">
-    <rect x="4.5"  y="12" width="3.4" height="8"  rx="1.7"/>
-    <rect x="10.3" y="8"  width="3.4" height="16" rx="1.7"/>
-    <rect x="16"   y="4.5" width="3.4" height="23" rx="1.7"/>
-    <rect x="21.7" y="9"  width="3.4" height="14" rx="1.7"/>
-    <rect x="27.5" y="13" width="3.4" height="6"  rx="1.7" transform="translate(-3.6,0)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <title>Echo app icon</title>
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="#29634a"/>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="57.5" stroke="#ffffff" stroke-opacity=".14"/>
+  <g stroke="#f2f5e9" stroke-width="16" stroke-linecap="round">
+    <path d="M65 114v28M96.5 91v74M128 70v116M159.5 91v74M191 114v28"/>
   </g>
 </svg>

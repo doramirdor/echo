@@ -8,14 +8,15 @@
   <meta name="theme-color" content="#ffffff" />
 
   <meta property="og:title" content="Echo: Speech to text for stronger Claude workflows" />
-  <meta property="og:description" content="Turn your voice into clean, refined text for Claude and every app. Free, open source, 100% local." />
+  <meta property="og:description" content="Turn your voice into clean, refined text for Claude and any app. The Apple Silicon build uses on-device Parakeet V3 by default." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://doramirdor.github.io/echo/" />
-  <meta property="og:image" content="https://doramirdor.github.io/echo/img/hero-lockup.png" />
-  <meta name="twitter:card" content="summary_large_image" />
+  <meta property="og:image" content="https://doramirdor.github.io/echo/img/icon.png?v=wave" />
+  <meta property="og:image:alt" content="Echo’s green waveform icon" />
+  <meta name="twitter:card" content="summary" />
 
-  <link rel="icon" type="image/svg+xml" href="img/logo.svg" />
-  <link rel="icon" type="image/png" href="img/icon.png" />
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg?v=wave" />
+  <link rel="icon" type="image/png" href="img/icon.png?v=wave" />
   <link rel="stylesheet" href="styles.css" />
   <!-- .reveal starts at opacity 0 and is un-hidden by IntersectionObserver; without JS it must not stay blank. -->
   <noscript><style>.reveal { opacity: 1 !important; }</style></noscript>
@@ -25,9 +26,7 @@
   <header class="nav" id="nav">
     <div class="nav__inner container">
       <a class="brand" href="#top" aria-label="Echo home">
-        <span class="brand__mark" aria-hidden="true">
-          <svg viewBox="0 0 28 28" fill="none"><rect x="2" y="10" width="3.2" height="8" rx="1.6" fill="currentColor"/><rect x="7.4" y="6" width="3.2" height="16" rx="1.6" fill="currentColor"/><rect x="12.8" y="2.5" width="3.2" height="23" rx="1.6" fill="currentColor"/><rect x="18.2" y="7" width="3.2" height="14" rx="1.6" fill="currentColor"/><rect x="23.4" y="11" width="3.2" height="6" rx="1.6" fill="currentColor"/></svg>
-      </span>
+        <img class="brand__mark" src="img/logo.svg?v=wave" alt="" width="30" height="30" />
         <span class="brand__name">Echo</span>
       </a>
       <nav class="nav__links" aria-label="Primary">
@@ -55,9 +54,9 @@
         <div class="hero__copy">
           <h1 class="hero__title">Speech to text for stronger <span class="grad">Claude</span> workflows.</h1>
           <p class="hero__sub">
-            Echo turns your voice into clean, refined text: transcripts and structured
-            context you can bring straight into Claude and any app. Open source,
-            privacy-first, built for builders.
+            Echo turns your voice into clean, refined text you can bring into Claude
+            or any app. The Apple Silicon build uses Parakeet V3 by default, so
+            transcription runs on your Mac.
           </p>
           <div class="hero__actions">
           <div class="hero__cta">
@@ -102,7 +101,7 @@
           <div class="dictate reveal" id="demo">
             <div class="dictate__top">
               <span class="dictate__rec"><span class="dictate__recdot" id="demoRec"></span> Recording</span>
-              <span class="dictate__engine">Local Whisper · on-device</span>
+              <span class="dictate__engine">Parakeet V3 · on-device</span>
               <span class="dictate__time" id="demoTime">0:08</span>
             </div>
 
@@ -148,7 +147,7 @@
           <div class="mascot mascot--wave" aria-hidden="true"></div>
           <div class="floatnote" aria-hidden="true">
             <span class="floatnote__lock"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2.2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></span>
-            <span><strong>100% private.</strong> Your audio never leaves your Mac.</span>
+            <span><strong>On-device transcription.</strong> Parakeet V3 keeps audio on your Mac.</span>
           </div>
         </div>
       </div>
@@ -168,7 +167,7 @@
           <article class="feature reveal">
             <span class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 10v4M8 6v12M12 3v18M16 7v10M20 10v4"/></svg></span>
             <h3>Transcribe accurately</h3>
-            <p>Local Whisper turns speech into text with punctuation. No API key, no upload.</p>
+            <p>Parakeet V3 turns speech into punctuated text in 25 supported languages. It runs without an API key.</p>
             <div class="feature__preview">
               <span class="fp-play"><svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
               <span class="fp-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
@@ -201,15 +200,15 @@
           <article class="feature reveal">
             <span class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="13 2 4 14 11 14 10 22 20 10 13 10 13 2"/></svg></span>
             <h3>Live transcription</h3>
-            <p>Text appears in real time as you speak, then is replaced by the polished version.</p>
+            <p>Choose macOS Speech to see text appear as you speak.</p>
             <div class="feature__preview fp-search"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg><span>streaming…</span></div>
           </article>
 
           <article class="feature reveal">
             <span class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2.2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></span>
             <h3>Privacy first</h3>
-            <p>Run fully offline with local Whisper and no LLM. Zero network calls, ever.</p>
-            <div class="feature__preview fp-private"><span class="fp-ready">100% private</span> data never leaves your Mac</div>
+            <p>After the one-time model download, Parakeet V3 works offline. Choose None for refinement to keep transcripts on your Mac.</p>
+            <div class="feature__preview fp-private"><span class="fp-ready">Local</span> offline dictation</div>
           </article>
         </div>
 
@@ -235,7 +234,7 @@
           <li class="step reveal">
             <span class="step__num">2</span>
             <h3>Transcribe</h3>
-            <p>Local Whisper converts speech to text with high accuracy.</p>
+            <p>Parakeet V3 turns your recording into text on your Mac.</p>
           </li>
           <li class="step reveal">
             <span class="step__num">3</span>
@@ -252,13 +251,13 @@
         <div class="flow reveal" aria-hidden="true">
           <div class="flow__node"><span class="flow__ic"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0012 0M12 17v3"/></svg></span><div><strong>Your voice</strong><small>spoken, in any app</small></div></div>
           <span class="flow__arrow"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-          <div class="flow__node"><span class="flow__ic"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6h14M5 10h14M5 14h9M5 18h11"/></svg></span><div><strong>Raw transcript</strong><small>on-device Whisper</small></div></div>
+          <div class="flow__node"><span class="flow__ic"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6h14M5 10h14M5 14h9M5 18h11"/></svg></span><div><strong>Raw transcript</strong><small>on-device Parakeet V3</small></div></div>
           <span class="flow__arrow"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
           <div class="flow__node"><span class="flow__ic"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9.5 13.9 11.4 12 16l-1.9-4.6L5.5 9.5l4.6-1.9z"/></svg></span><div><strong>Refined text</strong><small>grammar &amp; jargon fixed</small></div></div>
           <span class="flow__arrow"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
           <div class="flow__node flow__node--accent"><span class="flow__ic flow__ic--accent"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><div><strong>Claude-ready</strong><small>inserted at your cursor</small></div></div>
         </div>
-        <p class="sec-foot">Private by design · your audio never leaves your Mac and is never used to train models.</p>
+        <p class="sec-foot">Whisper is also available in Speech to Text settings.</p>
       </div>
     </section>
 
@@ -410,7 +409,7 @@ npm start
     <div class="container footer__inner">
       <div class="footer__brand">
         <a class="brand" href="#top">
-          <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none"><rect x="2" y="10" width="3.2" height="8" rx="1.6" fill="currentColor"/><rect x="7.4" y="6" width="3.2" height="16" rx="1.6" fill="currentColor"/><rect x="12.8" y="2.5" width="3.2" height="23" rx="1.6" fill="currentColor"/><rect x="18.2" y="7" width="3.2" height="14" rx="1.6" fill="currentColor"/><rect x="23.4" y="11" width="3.2" height="6" rx="1.6" fill="currentColor"/></svg></span>
+          <img class="brand__mark" src="img/logo.svg?v=wave" alt="" width="34" height="34" />
           <span class="brand__name">Echo</span>
         </a>
         <p>Speech to text that delivers clean context and faster decisions.</p>
