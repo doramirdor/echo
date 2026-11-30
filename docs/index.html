@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Echo: Speech to text for stronger Claude workflows</title>
   <meta name="description" content="Echo turns your voice into clean, refined text you can bring into Claude and any app. A free, open-source, privacy-first voice keyboard for macOS that runs on your Mac." />
-  <meta name="theme-color" content="#ffffff" />
+  <meta name="theme-color" content="#fbf8ee" />
 
   <meta property="og:title" content="Echo: Speech to text for stronger Claude workflows" />
   <meta property="og:description" content="Turn your voice into clean, refined text for Claude and any app. The Apple Silicon build uses on-device Parakeet V3 by default." />
@@ -17,7 +17,7 @@
 
   <link rel="icon" type="image/svg+xml" href="img/logo.svg?v=wave" />
   <link rel="icon" type="image/png" href="img/icon.png?v=wave" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=forest" />
   <!-- .reveal starts at opacity 0 and is un-hidden by IntersectionObserver; without JS it must not stay blank. -->
   <noscript><style>.reveal { opacity: 1 !important; }</style></noscript>
 </head>
@@ -110,17 +110,17 @@
                 <defs>
                   <path id="echoFlowPath" d="M -70 138 C 80 58, 182 70, 280 118 S 472 188, 632 104" fill="none"/>
                   <linearGradient id="echoFlowFill" gradientUnits="userSpaceOnUse" x1="24" y1="0" x2="540" y2="0">
-                    <stop offset="0" stop-color="#b9b4d0"/>
-                    <stop offset="0.32" stop-color="#a7a1c2"/>
-                    <stop offset="0.55" stop-color="#1a1730"/>
-                    <stop offset="0.82" stop-color="#5b48d6"/>
-                    <stop offset="1" stop-color="#9b6cf2"/>
+                    <stop offset="0" stop-color="#839681"/>
+                    <stop offset="0.32" stop-color="#738a75"/>
+                    <stop offset="0.55" stop-color="#193329"/>
+                    <stop offset="0.82" stop-color="#29634a"/>
+                    <stop offset="1" stop-color="#639068"/>
                   </linearGradient>
                 </defs>
                 <text class="dictate__flowtext" fill="url(#echoFlowFill)">
                   <textPath href="#echoFlowPath" startOffset="2%" id="echoFlowTextPath">can you send the report to Sarah by end of day and check if the API keys are still valid</textPath>
                 </text>
-                <circle class="dictate__spark" r="4.5" fill="#9b6cf2">
+                <circle class="dictate__spark" r="4.5" fill="#639068">
                   <animate attributeName="opacity" dur="4.6s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.14;0.86;1"/>
                   <animateMotion dur="4.6s" repeatCount="indefinite" keyPoints="0.12;0.92" keyTimes="0;1" calcMode="linear" rotate="auto">
                     <mpath href="#echoFlowPath"/>
