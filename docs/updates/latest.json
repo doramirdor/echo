@@ -1,0 +1,10 @@
+{
+  "version": "0.2.4",
+  "notes": "## Features\n- Check daily for updates and choose to install, be reminded in 24 hours, or skip the release.\n- Read a short changelog in the update dialog.\n\n## Bug fixes\n- Wait for recording startup and active dictation to finish before installing an update.\n\n## Improvements\n- Remember skipped versions and reminders after Echo is reopened.",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMFdGZkIwUW05RncvWkl4Umh0d2VSbmJOcU5lcDdnR09hanBNR2JkckFGSy9lb0kwRmUxWW5oWjVxM1htbGRHTWZiTDBsL0RVcEpPeVAzbzhxRjMrL0lGT2tlWXJadEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM0NDMzCWZpbGU6RWNob18wLjIuNF9hYXJjaDY0LmFwcC50YXIuZ3oKNzJJdll6Y0R1YmxlcWVDeGR1UDhpczRPeStoY01FRGo5dWhjY1ZGL2ozN0VYcW40NHlsMlVyM0lSQ0dFR1NIY0ZuTkxBaFJQYURzSDU3NzdCeW9sQ0E9PQo=",
+      "url": "https://github.com/doramirdor/echo/releases/download/website-v0.2.4/Echo_0.2.4_aarch64.app.tar.gz"
+    }
+  }
+}

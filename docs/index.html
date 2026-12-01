@@ -60,7 +60,7 @@
           </p>
           <div class="hero__actions">
           <div class="hero__cta">
-            <a class="btn btn--primary btn--lg" href="https://github.com/doramirdor/echo/releases/download/v0.2.3/Echo_0.2.3_aarch64_installer.dmg">Download for Apple Silicon
+            <a class="btn btn--primary btn--lg" href="https://github.com/doramirdor/echo/releases/download/website-v0.2.4/Echo_0.2.4_aarch64_installer.dmg">Download for Apple Silicon
               <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="15"/><polyline points="5 10 12 17 19 10"/><line x1="5" y1="21" x2="19" y2="21"/></svg>
             </a>
             <a class="btn btn--ghost btn--lg" href="https://github.com/doramirdor/echo" target="_blank" rel="noopener">
@@ -69,7 +69,7 @@
             </a>
           </div>
           <div class="hero__run">
-            <span class="hero__run-label">or, from your terminal</span>
+            <span class="hero__run-label">Universal v0.2.3 from your terminal</span>
             <button class="cmd" id="npxCopy" type="button" aria-label="Copy command: npx echo-whisper">
               <span class="cmd__prompt" aria-hidden="true">$</span>
               <code class="cmd__text">npx echo-whisper</code>
@@ -82,8 +82,8 @@
           </div>
           </div>
           <p class="hero__rel">
-            <a class="hero__rel-tag" href="https://github.com/doramirdor/echo/releases/latest" target="_blank" rel="noopener"><span id="relTag">v0.2.3</span></a>
-            <span>macOS 13+ &middot; <a href="https://github.com/doramirdor/echo/releases/tag/v0.2.3#assets">Intel and other downloads</a></span>
+            <a class="hero__rel-tag" href="https://github.com/doramirdor/echo/releases/tag/website-v0.2.4" target="_blank" rel="noopener">v0.2.4</a>
+            <span>macOS 13+ &middot; <a href="https://github.com/doramirdor/echo/releases/download/v0.2.3/Echo_0.2.3_universal.dmg">Intel download (v0.2.3)</a></span>
           </p>
           <ul class="hero__trust" aria-label="Highlights">
             <li><span class="tick"></span> Open source</li>
@@ -337,7 +337,7 @@
           <div class="codecard" id="get">
             <div class="codecard__bar"><span class="cc-dot"></span><span class="cc-dot"></span><span class="cc-dot"></span><span class="codecard__title">bash</span></div>
             <button class="copy" id="copyBtn" aria-label="Copy install commands">Copy</button>
-<pre><code id="installCode"><span class="c-muted"># Install &amp; launch (needs Node)</span>
+<pre><code id="installCode"><span class="c-muted"># Install universal v0.2.3 (needs Node)</span>
 npx echo-whisper
 
 <span class="c-muted"># …or build from source</span>
@@ -362,26 +362,26 @@ npm start
     <section class="whatsnew" id="whatsnew">
       <div class="container whatsnew__inner">
         <div class="whatsnew__head reveal">
-          <h2 class="section__title">What&rsquo;s new in <span id="relTitle">v0.2.3</span>.</h2>
-          <p class="section__lead">Echo now installs with one command, leaves the <kbd>fn</kbd> key under your control, and ships from a single Rust core.</p>
+          <h2 class="section__title">What&rsquo;s new in v0.2.4.</h2>
+          <p class="section__lead">Echo checks for updates daily and shows you what changed before you install.</p>
           <a class="link-arrow" href="https://github.com/doramirdor/echo/releases" target="_blank" rel="noopener">All releases &rarr;</a>
         </div>
 
         <ol class="rel reveal">
           <li class="rel__item">
             <span class="rel__ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg></span>
-            <h3>Install with one command</h3>
-            <p><code>npx echo-whisper</code> downloads the universal build and installs it. No Xcode, git, or cmake on the machine.</p>
+            <h3>Daily update checks</h3>
+            <p>Install the update, ask for a reminder in 24 hours, or skip that version. Echo remembers your choice after you reopen it.</p>
           </li>
           <li class="rel__item">
             <span class="rel__ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2.2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></span>
-            <h3>The fn key stays yours</h3>
-            <p>Turn the <kbd>fn</kbd> trigger off if you use the key for emoji, input source, or function keys &mdash; Echo hands it back to macOS and keeps recording on your hotkey. Stray taps no longer start a dictation.</p>
+            <h3>A short changelog</h3>
+            <p>See features, bug fixes, and improvements in the update dialog.</p>
           </li>
           <li class="rel__item">
             <span class="rel__ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></span>
-            <h3>One Rust core</h3>
-            <p>The parallel TypeScript build is gone. Everything runs through the Tauri app, so there is half as much code to read and keep honest.</p>
+            <h3>Install without interrupting dictation</h3>
+            <p>Echo verifies the update and waits for dictation to finish. The new version runs the next time you open Echo.</p>
           </li>
         </ol>
       </div>
@@ -396,7 +396,7 @@ npm start
           <h2 class="cta__title">Start capturing better context for <span class="grad">Claude</span>.</h2>
           <p class="cta__lead">Echo is the open-source voice keyboard built for builders who value clarity and privacy.</p>
           <div class="hero__cta">
-            <a class="btn btn--primary btn--lg" href="https://github.com/doramirdor/echo/releases/download/v0.2.3/Echo_0.2.3_aarch64_installer.dmg">Download for Apple Silicon</a>
+            <a class="btn btn--primary btn--lg" href="https://github.com/doramirdor/echo/releases/download/website-v0.2.4/Echo_0.2.4_aarch64_installer.dmg">Download for Apple Silicon</a>
             <a class="btn btn--ghost btn--lg" href="https://github.com/doramirdor/echo" target="_blank" rel="noopener">View on GitHub</a>
           </div>
         </div>
